@@ -2,28 +2,28 @@
 class Ddbd < Formula
   desc "Lightweight schemaless record database server"
   homepage "https://ddbd.skapi.com"
-  version "0.4.2"
+  version "0.4.3"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://cdn.broadwayinc.com/get/ddbd/0.4.2/ddbd-0.4.2-macos-aarch64.tar.gz"
-      sha256 "c15e3b8f48aa6d8a37fa12db6391030427f0d5e21337624fb2c73c2988e259c4"
+      url "https://cdn.broadwayinc.com/get/ddbd/0.4.3/ddbd-0.4.3-macos-aarch64.tar.gz"
+      sha256 "3a0a132e4a63c4e9204bdbcc3508e9a467e7872220160149be819778eca83a33"
     end
     on_intel do
-      url "https://cdn.broadwayinc.com/get/ddbd/0.4.2/ddbd-0.4.2-macos-x86_64.tar.gz"
-      sha256 "87f02a4f7c280c80782a58a375a8a04ea303b634baf6b9a8ce08cde872cfb773"
+      url "https://cdn.broadwayinc.com/get/ddbd/0.4.3/ddbd-0.4.3-macos-x86_64.tar.gz"
+      sha256 "e7b6094ddcb2fb1103313323c56a22dae7f65f86a22b6024565ea648892b7ff3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://cdn.broadwayinc.com/get/ddbd/0.4.2/ddbd-0.4.2-linux-aarch64.tar.gz"
-      sha256 "4e97cf7c94dba8e6281ef881d75ae38275e73e1b0b169cc952da39b6e007d2ab"
+      url "https://cdn.broadwayinc.com/get/ddbd/0.4.3/ddbd-0.4.3-linux-aarch64.tar.gz"
+      sha256 "b9b215244122e2eb9805c12a7ac248e07817674050c94550f9828d6051797d1c"
     end
     on_intel do
-      url "https://cdn.broadwayinc.com/get/ddbd/0.4.2/ddbd-0.4.2-linux-x86_64.tar.gz"
-      sha256 "f84f999bd2b2af148c451af0812f8d6cef58633c54b24dba04c4a69cfe74a097"
+      url "https://cdn.broadwayinc.com/get/ddbd/0.4.3/ddbd-0.4.3-linux-x86_64.tar.gz"
+      sha256 "201a670eaf586218192a367b6a09044dd591c353f8965e6140a1b00318f52638"
     end
   end
 
